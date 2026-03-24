@@ -1,0 +1,1121 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-24",
+    "period": "Apr 2025 – Mar 2026",
+    "total_human_comments": 594,
+    "total_categorized": 421,
+    "categories_count": 15
+  },
+  "insights": [
+    {
+      "key": "positive",
+      "label": "Positive Feedback",
+      "icon": "👏",
+      "description": "Approval, encouragement, and recognition",
+      "count": 120,
+      "reviewers": [
+        {
+          "name": "aDepan",
+          "count": 53
+        },
+        {
+          "name": "sadzai",
+          "count": 36
+        },
+        {
+          "name": "lrprice79q",
+          "count": 19
+        },
+        {
+          "name": "peter-qopla",
+          "count": 7
+        },
+        {
+          "name": "QoplaDima",
+          "count": 1
+        }
+      ],
+      "quotes": [
+        {
+          "text": "GJ!! left a couple of comments  1. When I saw you do this you clicked the eating options it removed the eating option. Is is supposed to happen?",
+          "author": "lrprice79q",
+          "pr": "fronty#5992",
+          "file": ""
+        },
+        {
+          "text": "GJ Something we  need to thing about in the future. We need to find better way to format the price.  - We format the price in the component or we pass it already formated",
+          "author": "sadzai",
+          "pr": "fronty#5644",
+          "file": ""
+        },
+        {
+          "text": "Gj Almost there 😄 left some comments",
+          "author": "sadzai",
+          "pr": "fronty#5644",
+          "file": ""
+        },
+        {
+          "text": "Looks good, just one thing when i have landscape img and i rotate it to portrait i can't see any more the top or the bottom",
+          "author": "sadzai",
+          "pr": "fronty#5922",
+          "file": ""
+        },
+        {
+          "text": "Looks good , and works fine ,  left some comments i thing it can make it faster.",
+          "author": "sadzai",
+          "pr": "fronty#5913",
+          "file": ""
+        }
+      ]
+    },
+    {
+      "key": "figma_design",
+      "label": "Design Fidelity",
+      "icon": "🎨",
+      "description": "Matching Figma designs, pixel-perfect implementation, visual accuracy",
+      "count": 87,
+      "reviewers": [
+        {
+          "name": "sadzai",
+          "count": 45
+        },
+        {
+          "name": "aDepan",
+          "count": 32
+        },
+        {
+          "name": "lrprice79q",
+          "count": 6
+        },
+        {
+          "name": "QoplaDima",
+          "count": 2
+        },
+        {
+          "name": "peter-qopla",
+          "count": 2
+        }
+      ],
+      "quotes": [
+        {
+          "text": "yeah i make it exakt like figma, the same height",
+          "author": "sadzai",
+          "pr": "fronty#5992",
+          "file": "src/customer/shared/onlineV2/OnlineEatingOptionsSelector.tsx"
+        },
+        {
+          "text": "GJ!! left a couple of comments  1. When I saw you do this you clicked the eating options it removed the eating option. Is is supposed to happen?",
+          "author": "lrprice79q",
+          "pr": "fronty#5992",
+          "file": ""
+        },
+        {
+          "text": "1- Make it smooth too when we open tipInput 2 -  Text area to big see figma   Figma:",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": ""
+        },
+        {
+          "text": "When you close the tipInput make it smooth too like a video in figma",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": ""
+        },
+        {
+          "text": "Horizontal scroll on iPhone SE (width is 375px).",
+          "author": "QoplaDima",
+          "pr": "fronty#5963",
+          "file": "src/customer/shared/onlineV2/OnlineShopInfoSection.tsx"
+        }
+      ]
+    },
+    {
+      "key": "code_suggestion",
+      "label": "Code Suggestions",
+      "icon": "💡",
+      "description": "Specific code alternatives and implementation suggestions from reviewers",
+      "count": 50,
+      "reviewers": [
+        {
+          "name": "sadzai",
+          "count": 32
+        },
+        {
+          "name": "aDepan",
+          "count": 10
+        },
+        {
+          "name": "lrprice79q",
+          "count": 8
+        }
+      ],
+      "quotes": [
+        {
+          "text": "you should probably change this one (small h)",
+          "author": "lrprice79q",
+          "pr": "fronty#5992",
+          "file": "src/stores/onlineStore.ts"
+        },
+        {
+          "text": "```javascript                              width={customTip.confirmedAmount !== null ? \"0px\" : \"48px\"}                             opacity={customTip.confirmedAmount !== null ? 0 : customTip.text ? 1 : 0.4}",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": "src/customer/shared/onlineV2/OnlineTipSelection.tsx"
+        },
+        {
+          "text": "```javascript //opacity={showCustomLink ? 1 : 0} opacity={viewMode === \"link\" ? 1 : 0}",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": "src/customer/shared/onlineV2/OnlineTipSelection.tsx"
+        },
+        {
+          "text": "```javascript setCustomTip(prev => ({ ...prev, text: val }));",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": "src/customer/shared/onlineV2/OnlineTipSelection.tsx"
+        },
+        {
+          "text": "Too many boolean useState, we can easily fall into a boolean trap. we can go from 5 useState to 2 useState",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": "src/customer/shared/onlineV2/OnlineTipSelection.tsx"
+        }
+      ]
+    },
+    {
+      "key": "ux_behavior",
+      "label": "UX & Interaction",
+      "icon": "🖱️",
+      "description": "Interaction patterns, animations, expand/collapse behavior, drawer UX",
+      "count": 23,
+      "reviewers": [
+        {
+          "name": "sadzai",
+          "count": 9
+        },
+        {
+          "name": "aDepan",
+          "count": 7
+        },
+        {
+          "name": "lrprice79q",
+          "count": 4
+        },
+        {
+          "name": "sivakolli120",
+          "count": 2
+        },
+        {
+          "name": "QoplaDima",
+          "count": 1
+        }
+      ],
+      "quotes": [
+        {
+          "text": "GJ!! left a couple of comments  1. When I saw you do this you clicked the eating options it removed the eating option. Is is supposed to happen?",
+          "author": "lrprice79q",
+          "pr": "fronty#5992",
+          "file": ""
+        },
+        {
+          "text": "1- Make it smooth too when we open tipInput 2 -  Text area to big see figma   Figma:",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": ""
+        },
+        {
+          "text": "Horizontal scroll on iPhone SE (width is 375px).",
+          "author": "QoplaDima",
+          "pr": "fronty#5963",
+          "file": "src/customer/shared/onlineV2/OnlineShopInfoSection.tsx"
+        },
+        {
+          "text": "1 - Check figma , if we don't have image, it's on the left , make it smooth when we get the image    2 - When i choose the first one i get the second one preSelected       Pl Test all when you done :D",
+          "author": "sadzai",
+          "pr": "fronty#5644",
+          "file": ""
+        },
+        {
+          "text": "1 - you forget to add text ( Max 1 val per artikel )    2 - If we have only one selected then it should be not enable to unselect it     3 - We can have addons in singel items (add one in storybook)  let place addons in the drawer under modification, (Created a ticker for [addons]( ). if you want to",
+          "author": "sadzai",
+          "pr": "fronty#5644",
+          "file": ""
+        }
+      ]
+    },
+    {
+      "key": "code_style",
+      "label": "Code Cleanup",
+      "icon": "✨",
+      "description": "Cleaner patterns, removing dead code, simplifying logic, combining imports",
+      "count": 23,
+      "reviewers": [
+        {
+          "name": "sadzai",
+          "count": 10
+        },
+        {
+          "name": "aDepan",
+          "count": 7
+        },
+        {
+          "name": "lrprice79q",
+          "count": 4
+        },
+        {
+          "name": "sivakolli120",
+          "count": 1
+        },
+        {
+          "name": "peter-qopla",
+          "count": 1
+        }
+      ],
+      "quotes": [
+        {
+          "text": "This should apply - let's remove them?",
+          "author": "lrprice79q",
+          "pr": "fronty#5992",
+          "file": "src/customer/shared/onlineV2/OnlineEatingOptionsSelector.tsx"
+        },
+        {
+          "text": "you can remove `as=span` an add height",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": "src/customer/shared/onlineV2/OnlineTipSelection.tsx"
+        },
+        {
+          "text": "if we dont use it you can remove `getNextEmptySelectionIndex`",
+          "author": "sadzai",
+          "pr": "fronty#5644",
+          "file": "src/customer/shared/onlineV2/OnlineBundleCreator.tsx"
+        },
+        {
+          "text": "1. We also need to show multi bundle products that don't have limits on so say a burger with fries, drink , etc..  3. Also we do have bundles that can be preselected so that would be nice add those to the story as well.  4. Let's remove this when it is selected in the first category selection    5. ",
+          "author": "lrprice79q",
+          "pr": "fronty#5644",
+          "file": ""
+        },
+        {
+          "text": "And if you add `box-sizing:border-box` - card will be exactly 152x220",
+          "author": "aDepan",
+          "pr": "fronty#5736",
+          "file": "src/customer/shared/onlineV2/OnlineUpsellCard.tsx"
+        }
+      ]
+    },
+    {
+      "key": "discussion",
+      "label": "Collaboration & Discussion",
+      "icon": "💬",
+      "description": "Back-and-forth discussion, collaborative problem-solving, change notifications",
+      "count": 18,
+      "reviewers": [
+        {
+          "name": "aDepan",
+          "count": 15
+        },
+        {
+          "name": "sadzai",
+          "count": 2
+        },
+        {
+          "name": "lrprice79q",
+          "count": 1
+        }
+      ],
+      "quotes": [
+        {
+          "text": "i did some changes in the code, check if everything is good @ManriquezQ",
+          "author": "sadzai",
+          "pr": "fronty#5992",
+          "file": ""
+        },
+        {
+          "text": "I did some changes , check it if it's okej",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": ""
+        },
+        {
+          "text": "Maybe can slightly improve story, so values can be cleared? Or what do you think?",
+          "author": "aDepan",
+          "pr": "fronty#5805",
+          "file": "src/stories/OnlineV2/OnlineLoginDrawerContent.stories.tsx"
+        },
+        {
+          "text": "I agree, we already have a check for `companyInfo.kycRecordId`",
+          "author": "aDepan",
+          "pr": "fronty#5834",
+          "file": "src/admin/components/company-verification/CompanyVerification.tsx"
+        },
+        {
+          "text": "Another case you can investigate and think how to handle is product with only 1 modification  This hack was used a lot in production  In express we simply add it directly to the cart, no options open. Because basically only 1 option exists In current online we open modal, but not much to do there   ",
+          "author": "aDepan",
+          "pr": "fronty#5736",
+          "file": ""
+        }
+      ]
+    },
+    {
+      "key": "translations",
+      "label": "Translations & i18n",
+      "icon": "🌐",
+      "description": "Translation file management, language store migration from useLanguage to useLanguageStore",
+      "count": 18,
+      "reviewers": [
+        {
+          "name": "aDepan",
+          "count": 15
+        },
+        {
+          "name": "sadzai",
+          "count": 3
+        }
+      ],
+      "quotes": [
+        {
+          "text": "i think this funktion can make it very slow if we have more 50 restaurangs, we have this function in a loop.  Maybe like this is better and we use `approvedMatchesMap`",
+          "author": "sadzai",
+          "pr": "fronty#5913",
+          "file": "src/admin/components/company-verification/components/KycCompaniesTable/GroupedKycSubTable.tsx"
+        },
+        {
+          "text": "So we don't need these translations anymore, right?",
+          "author": "aDepan",
+          "pr": "fronty#5805",
+          "file": "src/languages/en.json"
+        },
+        {
+          "text": "Or, you could use our component Button with variant=\"link\" Sllightly less properties then",
+          "author": "aDepan",
+          "pr": "fronty#5805",
+          "file": "src/customer/shared/onlineV2/OnlineLoginDrawerContent.tsx"
+        },
+        {
+          "text": "Extra points 1. Please update `useLanguage` imports to `useLanguageStore`, at least in files you touched 🙏  We will never have a separate issue to update all imports, but can do it on the way, gradually   2. Do you know if we need to highlight somehow special \"Revoke\" status on shops page?",
+          "author": "aDepan",
+          "pr": "fronty#5834",
+          "file": ""
+        },
+        {
+          "text": "What do you do with these fields? I probably missed it. I see only  So we anyway refetch all KYC. Or?",
+          "author": "aDepan",
+          "pr": "fronty#5834",
+          "file": "src/graphql/mutations/companyVerificationMutations.ts"
+        }
+      ]
+    },
+    {
+      "key": "architecture",
+      "label": "Architecture & Patterns",
+      "icon": "🏗️",
+      "description": "Using established hooks (useModal), utilities, enums from constants, GraphQL patterns",
+      "count": 15,
+      "reviewers": [
+        {
+          "name": "aDepan",
+          "count": 11
+        },
+        {
+          "name": "lrprice79q",
+          "count": 2
+        },
+        {
+          "name": "sivakolli120",
+          "count": 1
+        },
+        {
+          "name": "sadzai",
+          "count": 1
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Just spotted this you need to use the proper formatting here use the util function and you need to pass in the companyLocale",
+          "author": "lrprice79q",
+          "pr": "fronty#5818",
+          "file": "src/customer/shared/onlineV2/OnlineLastOrdersV2.tsx"
+        },
+        {
+          "text": "If you make it a separate component for this modal, you can take mutation and state there, so this component will be cleaner",
+          "author": "aDepan",
+          "pr": "fronty#5834",
+          "file": "src/admin/components/company-verification/components/KycDetailDrawer.tsx"
+        },
+        {
+          "text": "Why didn't you use our useModal with openModal functions and everything?",
+          "author": "aDepan",
+          "pr": "fronty#5834",
+          "file": "src/admin/components/company-verification/components/KycDetailDrawer.tsx"
+        },
+        {
+          "text": "Yeah! Looks good! Didn't know we had this util already 🧠",
+          "author": "aDepan",
+          "pr": "fronty#5784",
+          "file": ""
+        },
+        {
+          "text": "also in the files that you changed could you change the import statements for graphql use the pre set aliases this: import { GET_COMPANY_REF_PRODUCTS } from \"GraphQLQueries/ProductQueries\"; instead of: import { GET_COMPANY_REF_PRODUCTS } from \"../../../graphql/queries/ProductQueries\";  same for prov",
+          "author": "sivakolli120",
+          "pr": "fronty#5677",
+          "file": ""
+        }
+      ]
+    },
+    {
+      "key": "naming",
+      "label": "Naming & Readability",
+      "icon": "🏷️",
+      "description": "Variable, function, and component naming clarity",
+      "count": 12,
+      "reviewers": [
+        {
+          "name": "sadzai",
+          "count": 5
+        },
+        {
+          "name": "aDepan",
+          "count": 5
+        },
+        {
+          "name": "lrprice79q",
+          "count": 2
+        }
+      ],
+      "quotes": [
+        {
+          "text": "I think maybe we also need to rename this component.. it can be `multiple` categories here so something along the lines of `OnlineBundleCreator` and see comment about slots",
+          "author": "lrprice79q",
+          "pr": "fronty#5644",
+          "file": "src/customer/shared/onlineV2/OnlineBundleCategory.tsx"
+        },
+        {
+          "text": "Can we rename this one please to reflect that it is related to the categories `multiCategoryLimit` or something like that",
+          "author": "lrprice79q",
+          "pr": "fronty#5644",
+          "file": "src/customer/shared/onlineV2/OnlineBundleCategory.tsx"
+        },
+        {
+          "text": "maybe you can rename it to mergePopularDeals, so we have beter description.",
+          "author": "sadzai",
+          "pr": "qLoyaltyService#68",
+          "file": "src/loyalty/dashboard/loyalty-dashboard.service.ts"
+        },
+        {
+          "text": "Maybe better name instead of \"ah\"",
+          "author": "sadzai",
+          "pr": "fronty#5439",
+          "file": "src/admin/components/analytics-reports/shared/utils.ts"
+        },
+        {
+          "text": "I would suggest to rename const to company name, we might use them for other things as well",
+          "author": "aDepan",
+          "pr": "fronty#5251",
+          "file": "src/constants.ts"
+        }
+      ]
+    },
+    {
+      "key": "component_reuse",
+      "label": "Component Reuse",
+      "icon": "♻️",
+      "description": "Extract reusable components and leverage existing ones before creating new",
+      "count": 11,
+      "reviewers": [
+        {
+          "name": "aDepan",
+          "count": 8
+        },
+        {
+          "name": "sadzai",
+          "count": 2
+        },
+        {
+          "name": "lrprice79q",
+          "count": 1
+        }
+      ],
+      "quotes": [
+        {
+          "text": "GJ Something we  need to thing about in the future. We need to find better way to format the price.  - We format the price in the component or we pass it already formated",
+          "author": "sadzai",
+          "pr": "fronty#5644",
+          "file": ""
+        },
+        {
+          "text": "Or, you could use our component Button with variant=\"link\" Sllightly less properties then",
+          "author": "aDepan",
+          "pr": "fronty#5805",
+          "file": "src/customer/shared/onlineV2/OnlineLoginDrawerContent.tsx"
+        },
+        {
+          "text": "This slightly concerns me a little that if someone uses the bundle category component.. You have to remember to do `newIds[slotIndex] = \"\"`.",
+          "author": "lrprice79q",
+          "pr": "fronty#5644",
+          "file": "src/stories/OnlineV2/OnlineBundleCategory.stories.tsx"
+        },
+        {
+          "text": "Such a cute thing! Not sure where to use it, but with custom text and color - can be a nice reusable component ( block separator)",
+          "author": "aDepan",
+          "pr": "fronty#5805",
+          "file": "src/customer/shared/onlineV2/OnlineLoginDrawerContent.tsx"
+        },
+        {
+          "text": "I have some doubts here... because we used to have this button here   Can you try to use `GoogleAuthenticationButton` component?",
+          "author": "aDepan",
+          "pr": "fronty#5805",
+          "file": "src/customer/shared/onlineV2/OnlineLoginDrawerContent.tsx"
+        }
+      ]
+    },
+    {
+      "key": "performance",
+      "label": "Performance",
+      "icon": "⚡",
+      "description": "Memoization, preventing unnecessary re-renders",
+      "count": 11,
+      "reviewers": [
+        {
+          "name": "sadzai",
+          "count": 6
+        },
+        {
+          "name": "aDepan",
+          "count": 4
+        },
+        {
+          "name": "lrprice79q",
+          "count": 1
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Moved the array sorting outside the loop for performance optimization. You can put it above `handleSelectItem`.",
+          "author": "sadzai",
+          "pr": "fronty#5644",
+          "file": "src/customer/shared/onlineV2/OnlineBundleCreator.tsx"
+        },
+        {
+          "text": "if we have many restaurang regex can make it very slow   maybe if we create subTable with useMemo can make it lite bit faster",
+          "author": "sadzai",
+          "pr": "fronty#5913",
+          "file": "src/admin/components/company-verification/components/KycCompaniesTable/KycCompaniesTable.tsx"
+        },
+        {
+          "text": "we can optimaze this by using useMemo",
+          "author": "sadzai",
+          "pr": "fronty#5913",
+          "file": "src/admin/components/company-verification/components/KycCompaniesTable/GroupedKycSubTable.tsx"
+        },
+        {
+          "text": "i think if we filter out  approved first and create a map  and go throw just one time it make it much faster   we can have this function under usestate",
+          "author": "sadzai",
+          "pr": "fronty#5913",
+          "file": "src/admin/components/company-verification/components/KycCompaniesTable/GroupedKycSubTable.tsx"
+        },
+        {
+          "text": "1. Let's pass the shopMap to `LoyaltyDealLists` 2. Remove this callback 3. Output the shopNames from there",
+          "author": "lrprice79q",
+          "pr": "fronty#5647",
+          "file": "src/admin/components/loyalty/components/LoyaltyDealOverview.tsx"
+        }
+      ]
+    },
+    {
+      "key": "state_management",
+      "label": "State Management",
+      "icon": "🔄",
+      "description": "React state patterns — reducing useState count, avoiding boolean traps, consolidating into objects",
+      "count": 9,
+      "reviewers": [
+        {
+          "name": "sadzai",
+          "count": 7
+        },
+        {
+          "name": "aDepan",
+          "count": 2
+        }
+      ],
+      "quotes": [
+        {
+          "text": "i give you some comments if we change from 5 useState to 2 useState",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": ""
+        },
+        {
+          "text": "Too many boolean useState, we can easily fall into a boolean trap. we can go from 5 useState to 2 useState",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": "src/customer/shared/onlineV2/OnlineTipSelection.tsx"
+        },
+        {
+          "text": "we can have different name for modification , maybe only one useState w object can do the jobb",
+          "author": "sadzai",
+          "pr": "fronty#5644",
+          "file": "src/stories/OnlineV2/OnlineSelectionItem.stories.tsx"
+        },
+        {
+          "text": "i think if we filter out  approved first and create a map  and go throw just one time it make it much faster   we can have this function under usestate",
+          "author": "sadzai",
+          "pr": "fronty#5913",
+          "file": "src/admin/components/company-verification/components/KycCompaniesTable/GroupedKycSubTable.tsx"
+        },
+        {
+          "text": "I would place all useState together",
+          "author": "aDepan",
+          "pr": "fronty#5251",
+          "file": "src/admin/components/company-verification/components/KycDetailDrawer.tsx"
+        }
+      ]
+    },
+    {
+      "key": "migration",
+      "label": "Ongoing Migrations",
+      "icon": "📦",
+      "description": "In-progress codebase migrations — useLanguageStore, react-icons/pi, gradual updates",
+      "count": 9,
+      "reviewers": [
+        {
+          "name": "aDepan",
+          "count": 6
+        },
+        {
+          "name": "sadzai",
+          "count": 2
+        },
+        {
+          "name": "peter-qopla",
+          "count": 1
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Extra points 1. Please update `useLanguage` imports to `useLanguageStore`, at least in files you touched 🙏  We will never have a separate issue to update all imports, but can do it on the way, gradually   2. Do you know if we need to highlight somehow special \"Revoke\" status on shops page?",
+          "author": "aDepan",
+          "pr": "fronty#5834",
+          "file": ""
+        },
+        {
+          "text": "Not a strong request, but if we decided to switch to react-icons/pi - please try to import from it, if/when you have time",
+          "author": "aDepan",
+          "pr": "fronty#5834",
+          "file": "src/admin/components/company-verification/CompanyVerificationAdmin.tsx"
+        },
+        {
+          "text": "Shouldn't we aim to use phosphor icons? ( import from \"react-icons/pi\" )",
+          "author": "aDepan",
+          "pr": "fronty#5736",
+          "file": "src/customer/shared/onlineV2/OnlineQuantitySelector.tsx"
+        },
+        {
+          "text": "So nice that you updated in here, but basically all customers migrated to V2 now )  We need to clean this folder eventually",
+          "author": "aDepan",
+          "pr": "fronty#5648",
+          "file": "src/admin/components/express-pos/express-checkout/components/Cart.js"
+        },
+        {
+          "text": "like above , rebase and use react-icons/pi",
+          "author": "sadzai",
+          "pr": "fronty#5583",
+          "file": "src/admin/components/loyalty/components/LoyaltyDealStatsCard.tsx"
+        }
+      ]
+    },
+    {
+      "key": "edge_cases",
+      "label": "Edge Cases & Guards",
+      "icon": "🛡️",
+      "description": "Catching potential null/undefined, boundary conditions, empty states",
+      "count": 8,
+      "reviewers": [
+        {
+          "name": "aDepan",
+          "count": 5
+        },
+        {
+          "name": "sadzai",
+          "count": 3
+        }
+      ],
+      "quotes": [
+        {
+          "text": "if (approvedShops.length === 0) continue; – If a company has 100 restaurants but none are approved yet, it skips right away instead of spinning 10,000 times unnecessarily.  Shorter inner loop: approvedShops.some(...) only looks for the stores that are actually approved, which is a much shorter list ",
+          "author": "sadzai",
+          "pr": "fronty#5913",
+          "file": "src/admin/components/company-verification/utils.ts"
+        },
+        {
+          "text": "When we pass options we need somehow to remember to pass all options for modifications. Product can have have both sizes and flavors. Probably we will end up in opening drawer. Hopefully it's a very edge case now. Maybe will improve later",
+          "author": "aDepan",
+          "pr": "fronty#5736",
+          "file": "src/stories/OnlineV2/OnlineUpsellCard.stories.tsx"
+        },
+        {
+          "text": "What happing if maxLimitPerItem === 0?",
+          "author": "sadzai",
+          "pr": "fronty#5644",
+          "file": "src/customer/shared/onlineV2/OnlineBundleCategory.tsx"
+        },
+        {
+          "text": "What if it's amount discount?  In campaigns we can have both",
+          "author": "aDepan",
+          "pr": "fronty#5751",
+          "file": "src/customer/shared/onlineV2/OnlineDiscountCouponDrawerContent.tsx"
+        },
+        {
+          "text": "Do you know why _hover should be undefined?",
+          "author": "aDepan",
+          "pr": "fronty#5648",
+          "file": "src/admin/utils/AnimatedComponents.tsx"
+        }
+      ]
+    },
+    {
+      "key": "price_formatting",
+      "label": "Price Formatting",
+      "icon": "💰",
+      "description": "Standardizing price/currency display across the platform",
+      "count": 4,
+      "reviewers": [
+        {
+          "name": "sadzai",
+          "count": 3
+        },
+        {
+          "name": "lrprice79q",
+          "count": 1
+        }
+      ],
+      "quotes": [
+        {
+          "text": "GJ Something we  need to thing about in the future. We need to find better way to format the price.  - We format the price in the component or we pass it already formated",
+          "author": "sadzai",
+          "pr": "fronty#5644",
+          "file": ""
+        },
+        {
+          "text": "```javsacript  <OnlineInput                                 value={                                     customTip.confirmedAmount !== null                                         ? formatAmount(customTip.confirmedAmount)                                         : customTip.text                       ",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": "src/customer/shared/onlineV2/OnlineTipSelection.tsx"
+        },
+        {
+          "text": "you can remove `as=span` an add height",
+          "author": "sadzai",
+          "pr": "fronty#5937",
+          "file": "src/customer/shared/onlineV2/OnlineTipSelection.tsx"
+        },
+        {
+          "text": "Just spotted this you need to use the proper formatting here use the util function and you need to pass in the companyLocale",
+          "author": "lrprice79q",
+          "pr": "fronty#5818",
+          "file": "src/customer/shared/onlineV2/OnlineLastOrdersV2.tsx"
+        }
+      ]
+    },
+    {
+      "key": "testing",
+      "label": "Testing",
+      "icon": "🧪",
+      "description": "Test coverage and including test steps in PRs",
+      "count": 3,
+      "reviewers": [
+        {
+          "name": "peter-qopla",
+          "count": 1
+        },
+        {
+          "name": "lrprice79q",
+          "count": 1
+        },
+        {
+          "name": "sadzai",
+          "count": 1
+        }
+      ],
+      "quotes": [
+        {
+          "text": "I tried with above test steps but got this :/",
+          "author": "peter-qopla",
+          "pr": "fronty#5625",
+          "file": ""
+        },
+        {
+          "text": "@ManriquezQ Can you place a way to test this in the branch please",
+          "author": "lrprice79q",
+          "pr": "qReport#116",
+          "file": ""
+        }
+      ]
+    }
+  ],
+  "hotspot_files": [
+    {
+      "path": "src/admin/components/company-verification/CompanyVerification.tsx",
+      "comments": 27,
+      "themes": [
+        "Design Fidelity",
+        "Collaboration & Discussion",
+        "Translations & i18n"
+      ]
+    },
+    {
+      "path": "src/main/java/se/qopla/mothership/service/YearlyCompanyKycRecordService.java",
+      "comments": 23,
+      "themes": [
+        "Design Fidelity",
+        "Code Cleanup",
+        "Collaboration & Discussion"
+      ]
+    },
+    {
+      "path": "src/customer/shared/onlineV2/OnlineSelectionItem.tsx",
+      "comments": 22,
+      "themes": [
+        "Design Fidelity",
+        "Code Cleanup",
+        "Code Suggestions"
+      ]
+    },
+    {
+      "path": "src/customer/shared/onlineV2/OnlineTipSelection.tsx",
+      "comments": 18,
+      "themes": [
+        "Code Suggestions",
+        "State Management",
+        "UX & Interaction"
+      ]
+    },
+    {
+      "path": "src/admin/components/company-verification/utils.ts",
+      "comments": 16,
+      "themes": [
+        "Code Suggestions",
+        "Design Fidelity",
+        "Naming & Readability"
+      ]
+    },
+    {
+      "path": "src/admin/components/company-verification/components/KycDetailDrawer.tsx",
+      "comments": 15,
+      "themes": [
+        "Architecture & Patterns",
+        "Design Fidelity",
+        "Component Reuse"
+      ]
+    },
+    {
+      "path": "src/admin/components/company-verification/components/KycSubmissionDrawer.tsx",
+      "comments": 13,
+      "themes": [
+        "Design Fidelity",
+        "Code Suggestions",
+        "Collaboration & Discussion"
+      ]
+    },
+    {
+      "path": "src/admin/components/Login.tsx",
+      "comments": 9,
+      "themes": [
+        "Code Suggestions",
+        "Edge Cases & Guards"
+      ]
+    },
+    {
+      "path": "src/admin/components/company-verification/components/KycCompaniesTable/GroupedKycSubTable.tsx",
+      "comments": 8,
+      "themes": [
+        "Performance",
+        "Translations & i18n",
+        "State Management"
+      ]
+    },
+    {
+      "path": "src/customer/shared/onlineV2/OnlineBundleCategory.tsx",
+      "comments": 8,
+      "themes": [
+        "Design Fidelity",
+        "Naming & Readability",
+        "Edge Cases & Guards"
+      ]
+    },
+    {
+      "path": "src/customer/shared/onlineV2/OnlineUpsellCard.tsx",
+      "comments": 8,
+      "themes": [
+        "Design Fidelity",
+        "UX & Interaction",
+        "Code Cleanup"
+      ]
+    },
+    {
+      "path": "src/languages/sv.json",
+      "comments": 7,
+      "themes": [
+        "Translations & i18n"
+      ]
+    },
+    {
+      "path": "src/main/java/se/qopla/mothership/graphqlresolver/queries/YearlyCompanyKycRecordQuery.java",
+      "comments": 7,
+      "themes": [
+        "Design Fidelity",
+        "Code Cleanup",
+        "Edge Cases & Guards"
+      ]
+    },
+    {
+      "path": "src/customer/pages/marketplace/components/MarketplaceFooter.tsx",
+      "comments": 7,
+      "themes": [
+        "Code Suggestions"
+      ]
+    },
+    {
+      "path": "src/loyalty/deals/loyalty-deals.service.ts",
+      "comments": 6,
+      "themes": [
+        "Code Suggestions"
+      ]
+    }
+  ],
+  "top_discussed_prs": [
+    {
+      "ref": "fronty#5644",
+      "title": "f/5562 OnlineV2 - Add OnlineSelectionItem and OnlineBundleCategory components",
+      "comments": 53,
+      "reviewers": 2
+    },
+    {
+      "ref": "fronty#5055",
+      "title": "f/5014 Inform users about KYC with popup",
+      "comments": 53,
+      "reviewers": 1
+    },
+    {
+      "ref": "fronty#4845",
+      "title": "F/4779 kyc userview submission",
+      "comments": 38,
+      "reviewers": 1
+    },
+    {
+      "ref": "mothership#1309",
+      "title": "f/4779 kycSubmissionApprove",
+      "comments": 29,
+      "reviewers": 1
+    },
+    {
+      "ref": "fronty#5937",
+      "title": "f/5700 - Add tip selection component for OnlineV2",
+      "comments": 23,
+      "reviewers": 1
+    },
+    {
+      "ref": "fronty#5251",
+      "title": "F/4779 kyc userview submission",
+      "comments": 19,
+      "reviewers": 1
+    },
+    {
+      "ref": "fronty#4770",
+      "title": "i/4724 Add swish warnings & disable swish on major outage",
+      "comments": 17,
+      "reviewers": 2
+    },
+    {
+      "ref": "fronty#5583",
+      "title": "i/5515 - Add loyalty dashboard deal statistics components",
+      "comments": 16,
+      "reviewers": 2
+    },
+    {
+      "ref": "fronty#4732",
+      "title": "i/4731 umbrella user form migration",
+      "comments": 15,
+      "reviewers": 2
+    },
+    {
+      "ref": "fronty#5736",
+      "title": "f/5695 OnlineV2 - Redesign OnlineUpsellCard",
+      "comments": 14,
+      "reviewers": 1
+    }
+  ],
+  "codebase_knowledge": [
+    {
+      "rule": "Prefer useLanguageStore over useLanguage",
+      "source": "aDepan",
+      "detail": "Gradual migration in progress. Update imports in files you touch.",
+      "area": "i18n"
+    },
+    {
+      "rule": "Prefer react-icons/pi over other icon imports",
+      "source": "aDepan",
+      "detail": "When adding new icons, import from react-icons/pi library.",
+      "area": "UI"
+    },
+    {
+      "rule": "Avoid boolean traps with multiple useState",
+      "source": "sadzai",
+      "detail": "Consolidate related booleans into a single useState with a string union or object. E.g., viewMode: 'link' | 'input' | 'input-closing'",
+      "area": "React patterns"
+    },
+    {
+      "rule": "Sort translation JSON files",
+      "source": "aDepan",
+      "detail": "Keep en.json and sv.json keys alphabetically sorted. Pre-commit hook exists for this.",
+      "area": "i18n"
+    },
+    {
+      "rule": "Use useModal hook for modal state",
+      "source": "aDepan",
+      "detail": "Don't manually manage modal open/close state — use the existing useModal with openModal functions.",
+      "area": "Architecture"
+    },
+    {
+      "rule": "Use enums from constants for known values",
+      "source": "aDepan",
+      "detail": "E.g., BANK_GIRO/POST_GIRO should come from paymentAccountTypes enum, not hardcoded strings.",
+      "area": "Architecture"
+    },
+    {
+      "rule": "Extract reusable components early",
+      "source": "aDepan",
+      "detail": "When a modal, drawer, or UI block appears twice, extract it into a shared component immediately.",
+      "area": "React patterns"
+    },
+    {
+      "rule": "Create utils for repeated logic",
+      "source": "aDepan",
+      "detail": "Small formatting or mapping functions should be extracted to utils rather than inlined multiple times.",
+      "area": "Code quality"
+    },
+    {
+      "rule": "Include test steps in PR descriptions",
+      "source": "sadzai, peter-qopla, lrprice79q",
+      "detail": "PRs should document how to test the change, especially for backend/reporting changes.",
+      "area": "Process"
+    },
+    {
+      "rule": "Price formatting needs standardization",
+      "source": "sadzai",
+      "detail": "Format prices consistently — either in the component or passed as pre-formatted. Not both approaches.",
+      "area": "Business logic"
+    },
+    {
+      "rule": "Match Figma exactly for OnlineV2",
+      "source": "sadzai",
+      "detail": "OnlineV2 components should match Figma pixel-for-pixel. Check heights, spacing, font sizes.",
+      "area": "UI"
+    },
+    {
+      "rule": "Use useCallback/useMemo for handlers in lists",
+      "source": "sadzai, aDepan",
+      "detail": "Memoize callbacks and derived values, especially in components rendered in loops.",
+      "area": "Performance"
+    }
+  ]
+}
